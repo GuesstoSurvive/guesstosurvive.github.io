@@ -1,0 +1,16 @@
+{
+  "name": "Guess to Survive",
+  "short_name": "Guess to Survive",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#09252e",
+  "theme_color": "#09252e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
