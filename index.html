@@ -4,69 +4,93 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09252e">
-  <meta name="description" content="Play Guess to Survive, a free multilingual word guessing game for Android. Solve hidden words, avoid mistakes and survive each illustrated challenge.">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="Play Guess to Survive, a free word guessing game for Android. Solve hidden words letter by letter, manage seven mistakes and challenge yourself in six languages.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <link rel="canonical" href="https://guesstosurvive.github.io/">
-  <link rel="icon" href="data:,">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Guess to Survive">
   <meta property="og:title" content="Guess to Survive – Free Word Guessing Game for Android">
-  <meta property="og:description" content="Test your vocabulary, uncover hidden words and survive every challenge in this multilingual Android word game.">
+  <meta property="og:description" content="Uncover hidden words, use your letters wisely and survive the challenge. A multilingual word puzzle game for Android.">
   <meta property="og:url" content="https://guesstosurvive.github.io/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Guess to Survive – Word Guessing Game">
-  <meta name="twitter:description" content="A multilingual word guessing survival game for Android. One word at a time.">
+  <meta name="twitter:title" content="Guess to Survive – Free Android Word Game">
+  <meta name="twitter:description" content="A word guessing survival game in six languages. One word at a time.">
   <title>Guess to Survive – Free Word Guessing Game for Android</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "name": "Guess to Survive",
-    "operatingSystem": "Android",
-    "applicationCategory": "GameApplication",
-    "genre": ["Word Game", "Puzzle", "Word Guessing Game"],
-    "description": "A multilingual word guessing survival game. Reveal hidden words one letter at a time, manage your mistakes and complete illustrated challenges.",
-    "inLanguage": ["en", "de", "es", "fr", "it", "pt-BR"],
-    "isAccessibleForFree": true,
-    "url": "https://guesstosurvive.github.io/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive",
-    "installUrl": "https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive",
-    "softwareRequirements": "Android",
-    "author": {
-      "@type": "Organization",
-      "name": "Zemvuu"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://guesstosurvive.github.io/#organization",
+        "name": "Zemvuu",
+        "url": "https://guesstosurvive.github.io/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://guesstosurvive.github.io/#website",
+        "url": "https://guesstosurvive.github.io/",
+        "name": "Guess to Survive",
+        "publisher": {"@id": "https://guesstosurvive.github.io/#organization"},
+        "inLanguage": "en"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://guesstosurvive.github.io/#app",
+        "name": "Guess to Survive",
+        "operatingSystem": "Android",
+        "applicationCategory": "GameApplication",
+        "genre": ["Word Game", "Word Puzzle", "Word Guessing Game"],
+        "description": "A free multilingual word guessing survival game for Android. Reveal hidden words one letter at a time, manage seven incorrect guesses and play across six languages.",
+        "inLanguage": ["en", "de", "es", "fr", "it", "pt-BR"],
+        "isAccessibleForFree": true,
+        "url": "https://guesstosurvive.github.io/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive",
+        "softwareRequirements": "Android",
+        "publisher": {"@id": "https://guesstosurvive.github.io/#organization"}
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://guesstosurvive.github.io/#faq",
+        "mainEntity": [
+          {"@type":"Question","name":"What is Guess to Survive?","acceptedAnswer":{"@type":"Answer","text":"Guess to Survive is a free word guessing puzzle game for Android. Players reveal a hidden word by choosing letters and try to solve it before using all seven incorrect guesses."}},
+          {"@type":"Question","name":"Is Guess to Survive free?","acceptedAnswer":{"@type":"Answer","text":"The game is free to download on Google Play. Optional in-app purchases are available."}},
+          {"@type":"Question","name":"Which languages are available?","acceptedAnswer":{"@type":"Answer","text":"Guess to Survive supports English, German, Spanish, French, Italian and Brazilian Portuguese."}},
+          {"@type":"Question","name":"How do you play Guess to Survive?","acceptedAnswer":{"@type":"Answer","text":"Choose letters to uncover the hidden word. Correct letters reveal their positions, while incorrect guesses use one of your seven attempts."}},
+          {"@type":"Question","name":"Where can I download Guess to Survive?","acceptedAnswer":{"@type":"Answer","text":"The Android game is available from its official Google Play listing."}}
+        ]
+      }
+    ]
   }
   </script>
   <style>
     :root{color-scheme:dark;--ink:#f6e9ca;--gold:#f3ca80;--muted:#c8d5d4;--line:#89c7c455}
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
+    html{scroll-behavior:smooth;scroll-padding-top:20px}
     body{margin:0;min-height:100vh;font:16px/1.7 system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 8%,#286170 0,#123f4a 42%,#071b25 82%)}
-    a{color:var(--gold)}
-    a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    a{color:var(--gold)}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
     .wrap{width:min(1040px,calc(100% - 40px));margin:auto}
     nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #9ebcbd24}
-    nav a{text-decoration:none}.brand{font:700 15px Georgia,serif;letter-spacing:.1em;color:#ffe0a6}
-    .nav-link{font-size:14px;color:#d4e1e0}
+    nav a{text-decoration:none}.brand{font:700 15px Georgia,serif;letter-spacing:.1em;color:#ffe0a6}.nav-link{font-size:14px;color:#d4e1e0}
     .hero{text-align:center;padding:88px 0 82px}
     .sigil{width:66px;height:66px;border:2px solid #f4d49a99;transform:rotate(45deg);display:grid;place-items:center;margin:0 auto 28px;box-shadow:0 0 60px #9bdddc40}
     .sigil b{transform:rotate(-45deg);font:40px Georgia,serif;color:#f8d798}
     .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.25em;color:#b9e2dc;font-weight:700}
     h1{font:700 clamp(46px,9vw,88px)/.98 Georgia,serif;letter-spacing:-.04em;color:#ffdf9d;margin:22px 0;text-shadow:0 5px 25px #071a22aa}
-    .lead{max-width:700px;margin:0 auto 28px;font-size:clamp(17px,2.5vw,21px);color:#d8e8e5}
+    .lead{max-width:740px;margin:0 auto 28px;font-size:clamp(17px,2.5vw,21px);color:#d8e8e5}
     .actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:30px 0 22px}
     .button{display:inline-block;padding:13px 23px;border-radius:50px;text-decoration:none;font-weight:750;font-size:14px;letter-spacing:.04em}
     .primary{background:linear-gradient(135deg,#ffe4ad,#d5a85f);color:#172d31;box-shadow:0 8px 30px #030e1766}
     .secondary{border:1px solid #f3cd8d79;background:#f1d09b13;color:#ffe0a6}
     .micro{font-size:13px;color:#b9cecc}
-    section{padding:48px 0}
-    .section-heading{text-align:center;font:400 clamp(29px,5vw,40px)/1.2 Georgia,serif;color:#ffdfa9;margin:0 0 14px}
-    .section-intro{max-width:690px;text-align:center;margin:0 auto 34px;color:#d0dfdd}
+    section{padding:48px 0}.section-heading{text-align:center;font:400 clamp(29px,5vw,40px)/1.2 Georgia,serif;color:#ffdfa9;margin:0 0 14px}
+    .section-intro{max-width:730px;text-align:center;margin:0 auto 34px;color:#d0dfdd}
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .tile{padding:27px 24px;background:linear-gradient(150deg,#154b56c9,#0d2d3799);border:1px solid var(--line);border-radius:4px}
-    .glyph{font-size:25px;color:#ffdfa9}
-    h3{font:400 23px/1.25 Georgia,serif;color:#ffe1a9;margin:9px 0 10px}
+    .glyph{font-size:25px;color:#ffdfa9}h3{font:400 23px/1.25 Georgia,serif;color:#ffe1a9;margin:9px 0 10px}
     .tile p{color:#d4e1e0;font-size:14px;margin:0}
     .steps{max-width:760px;margin:0 auto;padding:0;list-style:none;counter-reset:step}
     .steps li{counter-increment:step;position:relative;padding:17px 20px 17px 66px;margin:12px 0;background:#123d47a8;border:1px solid #89c7c433}
@@ -74,75 +98,73 @@
     .steps strong{color:#ffe1a9}
     .language-list{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:24px}
     .language-list span{border:1px solid #89c7c455;border-radius:30px;padding:7px 15px;color:#dce9e5;font-size:13px;background:#0d2d378a}
-    .faq{max-width:780px;margin:0 auto}
-    details{padding:17px 20px;margin:10px 0;background:#123d47a8;border:1px solid #89c7c433}
-    summary{cursor:pointer;color:#ffe1a9;font-weight:650}
-    details p{margin:12px 0 0;color:#d4e1e0;font-size:14px}
-    .closing{text-align:center;padding:70px 20px 58px}
-    .closing h2{font:400 34px Georgia,serif;color:#f8deb2;margin:0 0 12px}
+    .faq{max-width:780px;margin:0 auto}details{padding:17px 20px;margin:10px 0;background:#123d47a8;border:1px solid #89c7c433}
+    summary{cursor:pointer;color:#ffe1a9;font-weight:650}details p{margin:12px 0 0;color:#d4e1e0;font-size:14px}
+    .closing{text-align:center;padding:70px 20px 58px}.closing h2{font:400 34px Georgia,serif;color:#f8deb2;margin:0 0 12px}
     footer{margin-top:20px;border-top:1px solid #9ebcbd31;color:#c2d2d0;font-size:13px;padding:24px 0 32px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     footer a{margin-left:12px}
     @media(max-width:700px){.grid{grid-template-columns:1fr}.hero{padding:68px 0 56px}section{padding:36px 0}.wrap{width:min(100% - 32px,1040px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
   <header class="wrap">
     <nav aria-label="Main navigation">
-      <a class="brand" href="/">✦ GUESS TO SURVIVE</a>
+      <a class="brand" href="/" aria-label="Guess to Survive home">✦ GUESS TO SURVIVE</a>
       <a class="nav-link" href="/privacy-policy.html">Privacy Policy</a>
     </nav>
   </header>
-
   <main>
-    <section class="hero wrap">
+    <section class="hero wrap" aria-labelledby="page-title">
       <div class="sigil" aria-hidden="true"><b>?</b></div>
-      <p class="eyebrow">A word guessing survival game</p>
-      <h1>GUESS TO<br>SURVIVE</h1>
-      <p class="lead">Think fast, choose your letters and uncover the hidden word. Guess to Survive is a multilingual word puzzle game for Android where every guess brings you closer to victory — or danger.</p>
+      <p class="eyebrow">Free Android word puzzle game</p>
+      <h1 id="page-title">GUESS TO<br>SURVIVE</h1>
+      <p class="lead">Think carefully, choose your letters and uncover the hidden word. Guess to Survive is a multilingual word guessing game for Android: every correct letter brings you closer to solving the puzzle, while every mistake puts your remaining chances at risk.</p>
       <div class="actions">
         <a class="button primary" href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener">Get it on Google Play</a>
         <a class="button secondary" href="#how-to-play">How to play</a>
       </div>
-      <p class="micro">Word puzzle · Letter guessing · Survival challenge · Android</p>
+      <p class="micro">Word guessing · Hangman-style puzzle · Six languages · Android</p>
     </section>
 
     <section class="wrap" aria-labelledby="features-title">
-      <h2 class="section-heading" id="features-title">A different kind of word game</h2>
-      <p class="section-intro">Love word games, vocabulary challenges and classic hangman-style puzzles? Put your guessing skills to the test. Find the hidden word before you run out of chances.</p>
+      <h2 class="section-heading" id="features-title">A word guessing game with a survival twist</h2>
+      <p class="section-intro">Enjoy word games, vocabulary puzzles and classic hangman-style challenges? Test your vocabulary and deduction skills as you reveal hidden words one letter at a time. You have seven incorrect guesses to solve each word.</p>
       <div class="grid">
-        <article class="tile"><span class="glyph" aria-hidden="true">◇</span><h3>Guess the hidden word</h3><p>Choose letters, reveal the mystery word and use what you know to solve each word puzzle.</p></article>
-        <article class="tile"><span class="glyph" aria-hidden="true">✧</span><h3>Survive each challenge</h3><p>Every incorrect guess matters. Keep track of your remaining attempts and try to make it to the end.</p></article>
-        <article class="tile"><span class="glyph" aria-hidden="true">❖</span><h3>Play your way</h3><p>Explore multiple languages and unlock visual themes to give your word guessing game a personal touch.</p></article>
+        <article class="tile"><span class="glyph" aria-hidden="true">◇</span><h3>Uncover hidden words</h3><p>Choose letters and reveal the mystery word. Use the letters you already know to work out what belongs in the remaining spaces.</p></article>
+        <article class="tile"><span class="glyph" aria-hidden="true">✧</span><h3>Make every guess count</h3><p>Incorrect letters use up your limited attempts. Think ahead, watch your remaining chances and try to solve the word before they run out.</p></article>
+        <article class="tile"><span class="glyph" aria-hidden="true">❖</span><h3>Play in six languages</h3><p>Switch between English, German, Spanish, French, Italian and Brazilian Portuguese for a multilingual word puzzle experience.</p></article>
       </div>
     </section>
 
     <section class="wrap" id="how-to-play" aria-labelledby="how-title">
       <h2 class="section-heading" id="how-title">How to play Guess to Survive</h2>
-      <p class="section-intro">The rules are easy to learn. The challenge is choosing the right letters before your chances run out.</p>
+      <p class="section-intro">The rules are simple to learn. The challenge is finding the hidden word before you run out of attempts.</p>
       <ol class="steps">
-        <li><strong>Look at the blanks.</strong> Each puzzle hides a word for you to discover.</li>
-        <li><strong>Pick a letter.</strong> A correct guess reveals where that letter appears in the word.</li>
-        <li><strong>Watch your mistakes.</strong> Incorrect guesses use up one of your limited attempts.</li>
-        <li><strong>Complete the word.</strong> Reveal every letter to solve the puzzle and survive the round.</li>
+        <li><strong>Study the blank spaces.</strong> Each round starts with a hidden word for you to discover.</li>
+        <li><strong>Choose a letter.</strong> A correct guess reveals every matching position in the word.</li>
+        <li><strong>Keep track of mistakes.</strong> Each incorrect letter uses one of your seven attempts.</li>
+        <li><strong>Solve the puzzle.</strong> Reveal all the letters to complete the word and survive the round.</li>
       </ol>
     </section>
 
     <section class="wrap" aria-labelledby="languages-title">
-      <h2 class="section-heading" id="languages-title">A multilingual word puzzle</h2>
-      <p class="section-intro">Play and practise word recognition in six supported languages.</p>
-      <div class="language-list" aria-label="Supported languages">
-        <span>English</span><span>Deutsch</span><span>Español</span><span>Français</span><span>Italiano</span><span>Português (Brasil)</span>
+      <h2 class="section-heading" id="languages-title">A multilingual word puzzle game</h2>
+      <p class="section-intro">Practise vocabulary and word recognition in six supported languages. Choose the language you want to play in:</p>
+      <div class="language-list" aria-label="Supported game languages">
+        <span lang="en">English</span><span lang="de">Deutsch</span><span lang="es">Español</span><span lang="fr">Français</span><span lang="it">Italiano</span><span lang="pt-BR">Português (Brasil)</span>
       </div>
     </section>
 
     <section class="wrap" aria-labelledby="faq-title">
       <h2 class="section-heading" id="faq-title">Frequently asked questions</h2>
       <div class="faq">
-        <details><summary>What is Guess to Survive?</summary><p>Guess to Survive is a word guessing and survival puzzle game for Android. You uncover hidden words by selecting letters while trying not to run out of attempts.</p></details>
-        <details><summary>Is Guess to Survive free to play?</summary><p>You can download the game from Google Play for free. Optional in-app purchases are available.</p></details>
-        <details><summary>Which languages are supported?</summary><p>The game supports English, German, Spanish, French, Italian and Brazilian Portuguese.</p></details>
-        <details><summary>Is this a hangman-style word game?</summary><p>Yes. It uses the familiar idea of guessing a hidden word one letter at a time, presented as a survival-themed puzzle game.</p></details>
-        <details><summary>Where can I download Guess to Survive?</summary><p>Get the Android version from its official <a href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener">Google Play listing</a>.</p></details>
+        <details><summary>What is Guess to Survive?</summary><p>Guess to Survive is a free word guessing puzzle game for Android. Reveal a hidden word by selecting letters and try to solve it before using all seven incorrect guesses.</p></details>
+        <details><summary>Is Guess to Survive free to play?</summary><p>The game is free to download on Google Play. Optional in-app purchases are available.</p></details>
+        <details><summary>Which languages does the game support?</summary><p>You can play in English, German, Spanish, French, Italian and Brazilian Portuguese.</p></details>
+        <details><summary>Is Guess to Survive a hangman game?</summary><p>It uses the familiar word-guessing mechanic of revealing a hidden word one letter at a time, presented with a survival theme.</p></details>
+        <details><summary>How many wrong guesses can I make?</summary><p>You have seven incorrect guesses to solve the hidden word. Choose your letters carefully.</p></details>
+        <details><summary>Where can I download the Android game?</summary><p>Download Guess to Survive from its official <a href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener">Google Play page</a>.</p></details>
       </div>
     </section>
 
@@ -152,7 +174,6 @@
       <a class="button primary" href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener">Play Guess to Survive</a>
     </section>
   </main>
-
   <footer class="wrap">
     <span>© 2026 Guess to Survive</span>
     <span><a href="/privacy-policy.html">Privacy Policy</a><a href="https://github.com/GuesstoSurvive" target="_blank" rel="noopener">GitHub</a></span>
