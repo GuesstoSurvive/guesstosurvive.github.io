@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://guesstosurvive.github.io/sitemap.xml
