@@ -52,8 +52,13 @@
     h1{font:700 clamp(46px,9vw,88px)/.98 Georgia,serif;letter-spacing:-.04em;color:#ffdf9d;margin:22px 0;text-shadow:0 5px 25px #071a22aa}
     .lead{max-width:760px;margin:0 auto 28px;font-size:clamp(17px,2.5vw,21px);color:#d8e8e5}
     .actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:30px 0 22px}
-    .button{display:inline-block;padding:13px 23px;border-radius:50px;text-decoration:none;font-weight:750;font-size:14px;letter-spacing:.04em}
-    .primary{background:linear-gradient(135deg,#ffe4ad,#d5a85f);color:#172d31;box-shadow:0 8px 30px #030e1766}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:16px 27px;border-radius:12px;text-decoration:none;font-weight:750;font-size:16px;letter-spacing:.02em;transition:transform .18s ease,box-shadow .18s ease}
+    .button:hover{transform:translateY(-2px)}
+    .primary{min-width:260px;min-height:76px;background:linear-gradient(135deg,#ffe9bd,#d5a85f);color:#172d31;box-shadow:0 10px 34px #030e1777;border:1px solid #ffe7b6}
+    .play-mark{width:35px;height:35px;flex:none}
+    .button-copy{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+    .button-copy small{font-size:10px;font-weight:650;letter-spacing:.13em;text-transform:uppercase;opacity:.78;margin-bottom:4px}
+    .button-copy strong{font-size:19px;letter-spacing:0}
     .secondary{border:1px solid #f3cd8d79;background:#f1d09b13;color:#ffe0a6}
     .micro{font-size:13px;color:#b9cecc}
     section{padding:54px 0}.section-heading{text-align:center;font:400 clamp(29px,5vw,40px)/1.2 Georgia,serif;color:#ffdfa9;margin:0 0 14px}
@@ -95,7 +100,7 @@
       <h1 id="page-title">GUESS TO<br>SURVIVE</h1>
       <p class="lead">A word guessing game where every letter matters. Uncover the hidden word, think ahead and make your seven attempts count. Take on the survival-themed challenge in six different languages.</p>
       <div class="actions">
-        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="button primary" href="https://play.google.com/store/apps/details?id=com.zemvuu.guesstosurvive" target="_blank" rel="noopener" aria-label="Get Guess to Survive on Google Play"><svg class="play-mark" viewBox="0 0 48 48" role="img" aria-label="Google Play"><path fill="#00d6ff" d="M5 3.8 27 24 5 44.2c-.7-.7-1-1.6-1-2.8V6.6c0-1.2.3-2.1 1-2.8Z"/><path fill="#00f076" d="m5 3.8 26 15.8-4 4.4L5 3.8Z"/><path fill="#ffce00" d="m31 19.6 9.5 5.8c1.9 1.2 1.9 2.8 0 4L31 35.2 22 24l9-4.4Z"/><path fill="#ff3a44" d="m5 44.2 22-20.2 4 11.2L7 45c-.8.4-1.5.1-2-.8Z"/></svg><span class="button-copy"><small>Download on</small><strong>Google Play</strong></span></a>
         <a class="button secondary" href="#how-to-play">Discover the game</a>
       </div>
       <p class="micro">Word guessing · Hangman-style puzzle · Six languages · Android</p>
